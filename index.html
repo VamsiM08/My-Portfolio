@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mittapalem Vamsi Krishna | Full Stack & Python Developer</title>
+    <meta name="description" content="Portfolio of Mittapalem Vamsi Krishna - Computer Science student specializing in Python, MySQL, Full Stack Development, and software engineering.">
+    <meta name="keywords" content="Mittapalem Vamsi Krishna, Vamsi Krishna Portfolio, Python Developer, Full Stack Developer, Madanapalle Institute of Technology and Science">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Animated Canvas/Gradients -->
+    <div class="bg-glow-container" aria-hidden="true">
+        <div class="glow-orb orb-1"></div>
+        <div class="glow-orb orb-2"></div>
+        <div class="glow-orb orb-3"></div>
+    </div>
+    
+    <!-- Navigation Header -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-accent">&lt;</span>Vamsi<span class="logo-accent">/&gt;</span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#about" class="nav-link"><i class="fa-solid fa-user"></i> About</a>
+                <a href="#skills" class="nav-link"><i class="fa-solid fa-code"></i> Skills</a>
+                <a href="#experience" class="nav-link"><i class="fa-solid fa-briefcase"></i> Experience</a>
+                <a href="#projects" class="nav-link"><i class="fa-solid fa-folder-open"></i> Projects</a>
+                <a href="#certificates" class="nav-link"><i class="fa-solid fa-certificate"></i> Certifications</a>
+                <a href="#contact" class="nav-link"><i class="fa-solid fa-envelope"></i> Contact</a>
+            </nav>
+            
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Theme">
+                    <i class="fa-solid fa-moon" id="theme-icon"></i>
+                </button>
+                <a href="resume.html?download=pdf" target="_blank" class="btn btn-primary btn-sm" id="nav-download-pdf-btn">
+                    <i class="fa-solid fa-download"></i> Download Resume PDF
+                </a>
+                <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Navigation Menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section class="hero-section" id="hero">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="badge-pill">
+                        <span class="pulse-dot"></span> Available for Tech Opportunities
+                    </div>
+                    <h1 class="hero-title">
+                        Hello, I'm <br>
+                        <span class="gradient-text">Mittapalem Vamsi Krishna</span>
+                    </h1>
+                    <h2 class="hero-subtitle">
+                        I am a <span class="typing-text" id="typing-text"></span><span class="cursor">|</span>
+                    </h2>
+                    <p class="hero-description">
+                        Aspiring Computer Science student with strong expertise in Python & SQL. Passionate about building efficient, user-friendly software solutions, automated tools, and full-stack applications.
+                    </p>
+                    
+                    <div class="hero-cta">
+                        <a href="#projects" class="btn btn-primary">
+                            <span>Explore My Projects</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <a href="resume.html?download=pdf" target="_blank" class="btn btn-glass" id="hero-download-btn">
+                            <i class="fa-solid fa-file-arrow-down"></i> Download Resume PDF
+                        </a>
+                        <button class="btn btn-outline" id="hero-preview-btn">
+                            <i class="fa-solid fa-eye"></i> Preview Resume
+                        </button>
+                    </div>
+                    
+                    <div class="hero-stats">
+                        <div class="stat-card">
+                            <span class="stat-number">8.52</span>
+                            <span class="stat-label">B.Tech CGPA</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-card">
+                            <span class="stat-number">4+</span>
+                            <span class="stat-label">Apps Built</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-card">
+                            <span class="stat-number">4</span>
+                            <span class="stat-label">Certifications</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="code-card-wrapper">
+                        <div class="code-card">
+                            <div class="code-card-header">
+                                <div class="window-controls">
+                                    <span class="dot red"></span>
+                                    <span class="dot yellow"></span>
+                                    <span class="dot green"></span>
+                                </div>
+                                <span class="code-filename">vamsi_profile.py</span>
+                            </div>
+                            <pre class="code-body"><code><span class="code-keyword">class</span> <span class="code-class">SoftwareDeveloper</span>:
+    <span class="code-keyword">def</span> <span class="code-func">__init__</span>(self):
+        self.name = <span class="code-string">"Mittapalem Vamsi Krishna"</span>
+        self.degree = <span class="code-string">"B.Tech CSE"</span>
+        self.cgpa = <span class="code-number">8.52</span>
+        self.location = <span class="code-string">"Madanapalle, AP"</span>
+        self.interests = [
+            <span class="code-string">"Full Stack Development"</span>,
+            <span class="code-string">"Python Automation"</span>,
+            <span class="code-string">"Database Design"</span>
+        ]
+
+    <span class="code-keyword">def</span> <span class="code-func">get_skills</span>(self):
+        <span class="code-keyword">return</span> {
+            <span class="code-string">"languages"</span>: [<span class="code-string">"Python"</span>, <span class="code-string">"JS"</span>, <span class="code-string">"HTML/CSS"</span>],
+            <span class="code-string">"database"</span>: [<span class="code-string">"MySQL"</span>, <span class="code-string">"SQL"</span>],
+            <span class="code-string">"status"</span>: <span class="code-string">"Ready to innovate!"</span>
+        }
+
+dev = SoftwareDeveloper()
+<span class="code-builtin">print</span>(dev.get_skills())</code></pre>
+                        </div>
+                        <div class="visual-accent-badge">
+                            <i class="fa-brands fa-python"></i>
+                            <span>Python Specialist</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="section" id="about">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Get To Know Me</span>
+                    <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+                    <div class="title-bar"></div>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-card glass-card">
+                        <div class="about-icon">
+                            <i class="fa-solid fa-user-graduate"></i>
+                        </div>
+                        <h3>Education</h3>
+                        <div class="education-item">
+                            <h4>B.Tech in Computer Science & Engineering</h4>
+                            <p class="edu-institute">Madanapalle Institute of Technology and Science</p>
+                            <p class="edu-year"><i class="fa-solid fa-calendar-days"></i> 2023 – 2027</p>
+                            <div class="cgpa-tag">
+                                <i class="fa-solid fa-star"></i> CGPA: <strong>8.52</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-card glass-card span-2">
+                        <h3>Summary & Career Focus</h3>
+                        <p class="about-text">
+                            Aspiring Computer Science student with strong skills in Python and SQL. Passionate about building efficient, user-friendly software solutions with strong problem-solving, analytical thinking, and communication skills. Eager to contribute to innovative software development projects.
+                        </p>
+                        
+                        <div class="info-details-grid">
+                            <div class="info-detail-item">
+                                <i class="fa-solid fa-envelope"></i>
+                                <div>
+                                    <span class="detail-label">Email</span>
+                                    <a href="mailto:vamsimittapalem@gmail.com" class="detail-value">vamsimittapalem@gmail.com</a>
+                                </div>
+                            </div>
+                            <div class="info-detail-item">
+                                <i class="fa-solid fa-phone"></i>
+                                <div>
+                                    <span class="detail-label">Phone</span>
+                                    <a href="tel:7993448027" class="detail-value">7993448027</a>
+                                </div>
+                            </div>
+                            <div class="info-detail-item">
+                                <i class="fa-brands fa-linkedin"></i>
+                                <div>
+                                    <span class="detail-label">LinkedIn</span>
+                                    <a href="https://linkedin.com/in/vamsim08" target="_blank" rel="noopener noreferrer" class="detail-value">linkedin.com/in/vamsim08</a>
+                                </div>
+                            </div>
+                            <div class="info-detail-item">
+                                <i class="fa-solid fa-location-dot"></i>
+                                <div>
+                                    <span class="detail-label">Location</span>
+                                    <span class="detail-value">Madanapalle</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="section bg-alt" id="skills">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">My Technical Toolkit</span>
+                    <h2 class="section-title">Skills & <span class="gradient-text">Proficiency</span></h2>
+                    <div class="title-bar"></div>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- Languages -->
+                    <div class="skill-category-card glass-card">
+                        <div class="category-header">
+                            <i class="fa-solid fa-code"></i>
+                            <h3>Programming Languages</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-chip">
+                                <i class="fa-brands fa-python skill-icon python"></i>
+                                <span>Python</span>
+                            </div>
+                            <div class="skill-chip">
+                                <i class="fa-brands fa-html5 skill-icon html"></i>
+                                <span>HTML</span>
+                            </div>
+                            <div class="skill-chip">
+                                <i class="fa-brands fa-css3-alt skill-icon css"></i>
+                                <span>CSS</span>
+                            </div>
+                            <div class="skill-chip">
+                                <i class="fa-brands fa-js skill-icon js"></i>
+                                <span>JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Databases -->
+                    <div class="skill-category-card glass-card">
+                        <div class="category-header">
+                            <i class="fa-solid fa-database"></i>
+                            <h3>Database & Systems</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-chip">
+                                <i class="fa-solid fa-server skill-icon mysql"></i>
+                                <span>MySQL</span>
+                            </div>
+                            <div class="skill-chip">
+                                <i class="fa-brands fa-windows skill-icon win"></i>
+                                <span>Windows OS</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Development Domain -->
+                    <div class="skill-category-card glass-card">
+                        <div class="category-header">
+                            <i class="fa-solid fa-layer-group"></i>
+                            <h3>Area of Interest</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-chip">
+                                <i class="fa-solid fa-laptop-code skill-icon fullstack"></i>
+                                <span>Full Stack Development</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section class="section" id="experience">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Work History</span>
+                    <h2 class="section-title">Experience <span class="gradient-text">Details</span></h2>
+                    <div class="title-bar"></div>
+                </div>
+
+                <div class="timeline">
+                    <div class="timeline-item glass-card">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-header">
+                            <div>
+                                <h3 class="timeline-role">Python Internship | Intern</h3>
+                            </div>
+                            <span class="timeline-badge"><i class="fa-solid fa-briefcase"></i> Internship</span>
+                        </div>
+                        <div class="timeline-content">
+                            <ul class="bullet-list" style="margin-left: 1rem; color: var(--text-secondary);">
+                                <li>Built 4 Python applications, including a Web Scraper, Data Visualization Dashboard, File Management Utility, and Automation Script.</li>
+                                <li>Applied 10+ core Python concepts, including functions, loops, file handling, exception handling, and data processing, to automate tasks and build practical solutions.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="section bg-alt" id="projects">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Featured Work</span>
+                    <h2 class="section-title">My <span class="gradient-text">Projects</span></h2>
+                    <div class="title-bar"></div>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card glass-card">
+                        <div class="project-banner project-1-bg">
+                            <div class="project-badge">Academic Project</div>
+                            <i class="fa-solid fa-calendar-check project-hero-icon"></i>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Smart Classroom & Timetable Scheduler</h3>
+                            <p class="project-description">
+                                Designed and engineered a Smart Classroom and Timetable Scheduling System to enable conflict-free scheduling and easy access for students and faculty, with an interactive, user-friendly interface supporting digital timetable display, classroom coordination, and academic planning.
+                            </p>
+                            <div class="project-tech-stack">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>Python</span>
+                            </div>
+                            <div class="project-footer">
+                                <span class="project-status"><i class="fa-solid fa-check-circle"></i> Completed</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card glass-card">
+                        <div class="project-banner project-2-bg">
+                            <div class="project-badge">Database & Web</div>
+                            <i class="fa-solid fa-vial-virus project-hero-icon"></i>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Automatic Test Case Generator</h3>
+                            <p class="project-description">
+                                Engineered an Automatic Test Case Generator using Python and MySQL to generate multiple test cases from uploaded programming problem statements and manage problem statements, test cases, and user results.
+                            </p>
+                            <div class="project-tech-stack">
+                                <span>Python</span>
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>MySQL</span>
+                            </div>
+                            <div class="project-footer">
+                                <span class="project-status"><i class="fa-solid fa-check-circle"></i> Completed</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications Section -->
+        <section class="section" id="certificates">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Credentials & Courses</span>
+                    <h2 class="section-title">Certificates</h2>
+                    <div class="title-bar"></div>
+                </div>
+
+                <div class="certs-grid">
+                    <div class="cert-card glass-card">
+                        <div class="cert-icon-wrapper infosys">
+                            <i class="fa-brands fa-python"></i>
+                        </div>
+                        <div class="cert-info">
+                            <h4>Programming in Python</h4>
+                            <p class="cert-issuer">Infosys Springboard</p>
+                        </div>
+                    </div>
+
+                    <div class="cert-card glass-card">
+                        <div class="cert-icon-wrapper hackerrank">
+                            <i class="fa-solid fa-database"></i>
+                        </div>
+                        <div class="cert-info">
+                            <h4>SQL</h4>
+                            <p class="cert-issuer">HackerRank</p>
+                        </div>
+                    </div>
+
+                    <div class="cert-card glass-card">
+                        <div class="cert-icon-wrapper cisco">
+                            <i class="fa-solid fa-brain"></i>
+                        </div>
+                        <div class="cert-info">
+                            <h4>Introduction to Modern AI</h4>
+                            <p class="cert-issuer">Cisco</p>
+                        </div>
+                    </div>
+
+                    <div class="cert-card glass-card">
+                        <div class="cert-icon-wrapper nptel">
+                            <i class="fa-solid fa-comments"></i>
+                        </div>
+                        <div class="cert-info">
+                            <h4>Speaking effectively</h4>
+                            <p class="cert-issuer">NPTEL</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements Section -->
+        <section class="section bg-alt" id="achievements">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Honors & Competitions</span>
+                    <h2 class="section-title">Achievements</h2>
+                    <div class="title-bar"></div>
+                </div>
+
+                <div class="achievements-grid">
+                    <div class="achievement-card glass-card">
+                        <div class="achievement-icon gold-medal">
+                            <i class="fa-solid fa-medal"></i>
+                        </div>
+                        <div class="achievement-details">
+                            <h3>Shot Put Gold Medal</h3>
+                            <p>Received a Gold Medal in Shot Put.</p>
+                        </div>
+                    </div>
+
+                    <div class="achievement-card glass-card">
+                        <div class="achievement-icon hackathon">
+                            <i class="fa-solid fa-lightbulb"></i>
+                        </div>
+                        <div class="achievement-details">
+                            <h3>Smart India Hackathon</h3>
+                            <p>Participated in the Smart India Hackathon, developing innovative solutions for real-world problems.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="section" id="contact">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Let's Connect</span>
+                    <h2 class="section-title">Contact <span class="gradient-text">Me</span></h2>
+                    <div class="title-bar"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-info-card glass-card">
+                        <h3>Get In Touch</h3>
+                        <p class="contact-intro">
+                            Whether you have an inquiry, potential opportunity, project collaboration, or just want to connect, feel free to drop a message!
+                        </p>
+
+                        <div class="contact-list">
+                            <a href="mailto:vamsimittapalem@gmail.com" class="contact-item">
+                                <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                                <div>
+                                    <span class="contact-label">Email</span>
+                                    <span class="contact-val">vamsimittapalem@gmail.com</span>
+                                </div>
+                            </a>
+
+                            <a href="tel:7993448027" class="contact-item">
+                                <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+                                <div>
+                                    <span class="contact-label">Phone</span>
+                                    <span class="contact-val">7993448027</span>
+                                </div>
+                            </a>
+
+                            <a href="https://linkedin.com/in/vamsim08" target="_blank" rel="noopener noreferrer" class="contact-item">
+                                <div class="contact-icon"><i class="fa-brands fa-linkedin-in"></i></div>
+                                <div>
+                                    <span class="contact-label">LinkedIn</span>
+                                    <span class="contact-val">linkedin.com/in/vamsim08</span>
+                                </div>
+                            </a>
+
+                            <div class="contact-item">
+                                <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+                                <div>
+                                    <span class="contact-label">Location</span>
+                                    <span class="contact-val">Madanapalle</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-card glass-card">
+                        <form id="contact-form" class="contact-form">
+                            <h3>Send A Message</h3>
+                            
+                            <div class="form-group">
+                                <label for="form-name">Your Name</label>
+                                <input type="text" id="form-name" placeholder="Enter your full name" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="form-email">Your Email</label>
+                                <input type="email" id="form-email" placeholder="Enter your email address" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="form-subject">Subject</label>
+                                <input type="text" id="form-subject" placeholder="e.g. Job Opportunity / Collaboration" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="form-message">Message</label>
+                                <textarea id="form-message" rows="4" placeholder="Write your message here..." required></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-full">
+                                <span>Send Message</span>
+                                <i class="fa-solid fa-paper-plane"></i>
+                            </button>
+                            
+                            <div id="form-response" class="form-response"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-left">
+                <span class="footer-logo">&lt;MITTAPALEM VAMSI KRISHNA/&gt;</span>
+                <p>B.Tech Computer Science & Engineering | Madanapalle Institute of Technology and Science</p>
+            </div>
+            
+            <div class="footer-socials">
+                <a href="https://linkedin.com/in/vamsim08" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                    <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+                <a href="mailto:vamsimittapalem@gmail.com" aria-label="Email">
+                    <i class="fa-solid fa-envelope"></i>
+                </a>
+                <a href="tel:7993448027" aria-label="Phone">
+                    <i class="fa-solid fa-phone"></i>
+                </a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 MITTAPALEM VAMSI KRISHNA. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Resume Modal -->
+    <div class="modal-overlay" id="resume-modal" aria-hidden="true">
+        <div class="modal-content glass-card">
+            <div class="modal-header">
+                <h3><i class="fa-solid fa-file-pdf"></i> Resume Preview (Original Format)</h3>
+                <button class="modal-close" id="close-resume-btn" aria-label="Close Modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="resume-preview-box">
+                    <iframe src="resume.html" title="MITTAPALEM VAMSI KRISHNA Resume" id="resume-frame"></iframe>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-primary" id="modal-dl-pdf-btn">
+                    <i class="fa-solid fa-download"></i> Download PDF
+                </button>
+                <a href="resume.html" target="_blank" class="btn btn-outline">
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i> Open Resume Page
+                </a>
+                <button class="btn btn-glass" id="modal-close-action">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

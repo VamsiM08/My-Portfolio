@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MITTAPALEM VAMSI KRISHNA - Resume</title>
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- html2pdf for instant client-side PDF download -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html, body {
+            background-color: #f7fafc;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            color: #000000;
+            line-height: 1.32;
+        }
+
+        body {
+            padding: 1.5rem 0.5rem;
+        }
+
+        .action-bar {
+            max-width: 760px;
+            margin: 0 auto 1rem auto;
+            display: flex;
+            justify-content: flex-end;
+            gap: 1rem;
+        }
+
+        .btn-dl {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.5rem 1.1rem;
+            background: #2b6cb0;
+            color: #ffffff;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            font-size: 0.88rem;
+            font-weight: 600;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            text-decoration: none;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+            transition: background 0.2s ease;
+        }
+
+        .btn-dl:hover {
+            background: #2c5282;
+        }
+
+        .resume-paper {
+            width: 760px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 1.6rem 2rem;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+
+        /* Header */
+        .name-title {
+            font-size: 1.65rem;
+            font-weight: bold;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            margin-bottom: 0.4rem;
+            font-family: Georgia, serif;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            row-gap: 0.25rem;
+            column-gap: 1.5rem;
+            font-size: 0.9rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 0.4rem;
+            color: #000000;
+            text-decoration: none;
+        }
+
+        .contact-item i {
+            font-size: 0.85rem;
+            width: 14px;
+            text-align: center;
+        }
+
+        /* Section Styling */
+        .section {
+            margin-bottom: 0.65rem;
+        }
+
+        .section:last-child {
+            margin-bottom: 0;
+        }
+
+        .section-heading {
+            font-size: 1.02rem;
+            font-weight: bold;
+            font-family: Georgia, serif;
+            margin-bottom: 0.15rem;
+        }
+
+        .section-divider {
+            border: none;
+            border-top: 1.5px solid #000000;
+            margin-bottom: 0.4rem;
+        }
+
+        /* Summary */
+        .summary-text {
+            font-size: 0.9rem;
+            text-align: justify;
+            line-height: 1.38;
+        }
+
+        /* Skills */
+        .skills-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.9rem;
+        }
+
+        .skills-table td {
+            padding: 0.12rem 0;
+            vertical-align: top;
+            white-space: nowrap;
+        }
+
+        .skills-table td.col-left {
+            padding-right: 1.2rem;
+        }
+
+        /* Education */
+        .edu-degree {
+            font-weight: bold;
+            font-size: 0.93rem;
+            margin-bottom: 0.08rem;
+        }
+
+        .edu-row {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.9rem;
+        }
+
+        /* Experience */
+        .exp-title {
+            font-weight: bold;
+            font-size: 0.93rem;
+            margin-bottom: 0.15rem;
+        }
+
+        .bullet-list {
+            list-style-type: disc;
+            padding-left: 1.2rem;
+            font-size: 0.9rem;
+            line-height: 1.38;
+        }
+
+        .bullet-list li {
+            margin-bottom: 0.15rem;
+        }
+
+        /* Projects */
+        .project-block {
+            margin-bottom: 0.45rem;
+        }
+
+        .project-block:last-child {
+            margin-bottom: 0;
+        }
+
+        .project-name {
+            font-weight: bold;
+            font-size: 0.93rem;
+            margin-bottom: 0.04rem;
+        }
+
+        .project-tech {
+            font-size: 0.88rem;
+            margin-bottom: 0.12rem;
+        }
+
+        .project-desc {
+            font-size: 0.9rem;
+            text-align: justify;
+            line-height: 1.35;
+        }
+
+        /* Certificates */
+        .certs-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.9rem;
+        }
+
+        .certs-table td {
+            padding: 0.12rem 0;
+        }
+
+        .certs-table td.col-left {
+            width: 60%;
+            padding-right: 1rem;
+        }
+
+        .certs-table td.col-right {
+            width: 40%;
+        }
+
+        /* Print Override */
+        @media print {
+            @page {
+                size: letter portrait;
+                margin: 0;
+            }
+            body {
+                padding: 0;
+                background: #fff;
+            }
+            .action-bar {
+                display: none;
+            }
+            .resume-paper {
+                box-shadow: none;
+                padding: 0.3in 0.4in;
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="action-bar">
+        <button class="btn-dl" onclick="downloadPDF()">
+            <i class="fa-solid fa-download"></i> Download 1-Page PDF
+        </button>
+        <button class="btn-dl" style="background:#4a5568;" onclick="window.print()">
+            <i class="fa-solid fa-print"></i> Print
+        </button>
+    </div>
+
+    <div class="resume-paper" id="resume-paper">
+        <!-- Header -->
+        <header>
+            <h1 class="name-title">MITTAPALEM VAMSI KRISHNA</h1>
+            <div class="contact-grid">
+                <a href="mailto:vamsimittapalem@gmail.com" class="contact-item">
+                    <i class="fa-solid fa-envelope"></i>
+                    <span>vamsimittapalem@gmail.com</span>
+                </a>
+                <span class="contact-item">
+                    <i class="fa-solid fa-phone"></i>
+                    <span>7993448027</span>
+                </span>
+                <a href="https://linkedin.com/in/vamsim08" target="_blank" class="contact-item">
+                    <i class="fa-brands fa-linkedin"></i>
+                    <span>linkedin.com/in/vamsim08</span>
+                </a>
+                <span class="contact-item">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span>Madanapalle</span>
+                </span>
+            </div>
+        </header>
+
+        <!-- Summary -->
+        <section class="section">
+            <h2 class="section-heading">Summary</h2>
+            <hr class="section-divider">
+            <p class="summary-text">
+                Aspiring Computer Science student with strong skills in Python and SQL. Passionate about building efficient, user-friendly software solutions with strong problem-solving, analytical thinking, and communication skills. Eager to contribute to innovative software development projects.
+            </p>
+        </section>
+
+        <!-- Skills -->
+        <section class="section">
+            <h2 class="section-heading">Skills</h2>
+            <hr class="section-divider">
+            <table class="skills-table">
+                <tr>
+                    <td class="col-left"><strong>Programming Languages :</strong> Python,HTML,CSS,JavaScript</td>
+                    <td class="col-right"><strong>Operating System :</strong> Windows</td>
+                </tr>
+                <tr>
+                    <td class="col-left"><strong>Database :</strong> MySQL</td>
+                    <td class="col-right"><strong>Area of Interest :</strong> Full Stack Development</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- Education -->
+        <section class="section">
+            <h2 class="section-heading">Education</h2>
+            <hr class="section-divider">
+            <div class="edu-degree">B.Tech Computer Science & Engineering</div>
+            <div class="edu-row">
+                <span>Madanapalle Institute of Technology and Science 2023-2027</span>
+                <span><strong>CGPA : 8.52</strong></span>
+            </div>
+        </section>
+
+        <!-- Experience -->
+        <section class="section">
+            <h2 class="section-heading">Experience</h2>
+            <hr class="section-divider">
+            <div class="exp-title">Python Internship | Intern</div>
+            <ul class="bullet-list">
+                <li>Built 4 Python applications, including a Web Scraper, Data Visualization Dashboard, File Management Utility, and Automation Script.</li>
+                <li>Applied 10+ core Python concepts, including functions, loops, file handling, exception handling, and data processing, to automate tasks and build practical solutions.</li>
+            </ul>
+        </section>
+
+        <!-- Projects -->
+        <section class="section">
+            <h2 class="section-heading">Projects</h2>
+            <hr class="section-divider">
+            
+            <div class="project-block">
+                <div class="project-name">Smart Classroom & Timetable Scheduler</div>
+                <div class="project-tech"><strong>Technologies Used:</strong> HTML, CSS, Python</div>
+                <p class="project-desc">
+                    Designed and engineered a Smart Classroom and Timetable Scheduling System to enable conflict-free scheduling and easy access for students and faculty, with an interactive, user-friendly interface supporting digital timetable display, classroom coordination, and academic planning..
+                </p>
+            </div>
+
+            <div class="project-block">
+                <div class="project-name">Automatic Test Case Generator</div>
+                <div class="project-tech"><strong>Technologies Used:</strong> Python, HTML, CSS, MySQL</div>
+                <p class="project-desc">
+                    Engineered an Automatic Test Case Generator using Python and MySQL to generate multiple test cases from uploaded programming problem statements and manage problem statements, test cases, and user results
+                </p>
+            </div>
+        </section>
+
+        <!-- Certificates -->
+        <section class="section">
+            <h2 class="section-heading">Certificates</h2>
+            <hr class="section-divider">
+            <table class="certs-table">
+                <tr>
+                    <td class="col-left"><strong>Programming in Python</strong> – Infosys Springboard</td>
+                    <td class="col-right"><strong>SQL</strong> – HackerRank</td>
+                </tr>
+                <tr>
+                    <td class="col-left"><strong>Introduction to Modern AI</strong> – Cisco</td>
+                    <td class="col-right"><strong>Speaking effectively</strong> – NPTEL</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- Achievements -->
+        <section class="section">
+            <h2 class="section-heading">Achievements</h2>
+            <hr class="section-divider">
+            <ul class="bullet-list">
+                <li>Received a Gold Medal in Shot Put.</li>
+                <li>Participated in the Smart India Hackathon, developing innovative solutions for real-world problems.</li>
+            </ul>
+        </section>
+    </div>
+
+    <script>
+        function downloadPDF() {
+            const element = document.getElementById('resume-paper');
+            const opt = {
+                margin:       [0.15, 0.2, 0.15, 0.2],
+                filename:     'Mittapalem_Vamsi_Krishna_Resume.pdf',
+                image:        { type: 'jpeg', quality: 0.98 },
+                html2canvas:  { scale: 2, useCORS: true, logging: false, scrollY: 0 },
+                jsPDF:        { unit: 'in', format: 'letter', orientation: 'portrait' },
+                pagebreak:    { mode: 'avoid-all' }
+            };
+
+            html2pdf().set(opt).from(element).save();
+        }
+
+        // Trigger PDF download automatically if URL parameter ?download=pdf is present
+        const urlParams = new URLSearchParams(window.location.search);
+        if (urlParams.get('download') === 'pdf') {
+            setTimeout(downloadPDF, 500);
+        }
+    </script>
+</body>
+</html>
